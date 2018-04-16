@@ -4,8 +4,8 @@
 2. Connect the GY-30, PWR-LEC and test the code.
 3. Connect the YL-69 and test the code. 
 4. Connect the Motor and test it.
-5. Connect the motor with the PWR-LEC and test them.
-6. Connect the water pump with the the YL-69 and test them.
+5. Connect the motor with the PWR-LEC by 5V 1 channel relay model and test them.
+6. Connect the water pump with the the YL-69 by 5V 1 channel relay model and test them.
 7. Connect all of them in a breadboard and test the system.
 8. Make the whole work together and test the final program.
 9. Use the Altium Designer to make a schematic
