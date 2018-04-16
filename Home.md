@@ -11,4 +11,4 @@
 9. Use the Altium Designer to make a schematic
 10. Make a physical and make all components work together, and test the system.
 
-## Problems what we meet
+## We use Raspberry PI 3, and we use Python 2 to program the project. The ditail of the code you can find in a file named Complete Code.
